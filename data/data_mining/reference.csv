@@ -1,0 +1,5 @@
+Algorithm,Learning category,Description
+K-means,Unsupervised,Partitions numeric points into k clusters using centroid distances
+Decision tree,Supervised,Splits features into branches to predict a target
+Apriori,Association mining,Finds frequent itemsets and association rules
+DBSCAN,Unsupervised,Groups dense regions and identifies noise without requiring k

@@ -1,0 +1,6 @@
+Command,Category,Purpose
+ros2 topic list,Topics,List available topics
+ros2 topic echo /chatter,Topics,Display received messages
+ros2 node list,Nodes,List running nodes
+ros2 pkg create --build-type ament_python demo,Packages,Create a Python package named demo
+colcon build,Build,Build packages in a workspace

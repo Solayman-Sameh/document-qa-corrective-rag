@@ -1,0 +1,4 @@
+Support: proportion of transactions containing an itemset.
+Confidence: proportion of transactions containing A that also contain B.
+Lift: confidence divided by the baseline frequency of B.
+Outlier: an observation unusually different from others.

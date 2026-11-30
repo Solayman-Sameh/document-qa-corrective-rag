@@ -1,0 +1,5 @@
+Model,Task,Description
+Linear regression,Numeric prediction,Predict a continuous value
+Logistic regression,Classification,Estimate class probability
+CNN,Image processing,Learn spatial features using convolution
+Transformer,Sequence modeling,Use attention to gather contextual information

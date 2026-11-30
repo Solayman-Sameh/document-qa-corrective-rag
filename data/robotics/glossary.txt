@@ -1,0 +1,4 @@
+Actuator: device that converts a command into physical motion.
+Encoder: sensor measuring rotation or displacement.
+QoS: communication policies such as reliability and history depth.
+URDF: Unified Robot Description Format.

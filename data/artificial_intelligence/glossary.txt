@@ -1,0 +1,4 @@
+Token: a unit of text processed by a language model.
+Epoch: one pass through a training dataset.
+Loss: numerical penalty measuring prediction error.
+Hyperparameter: setting chosen outside direct parameter training.
